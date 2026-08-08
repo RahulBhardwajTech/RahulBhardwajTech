@@ -1,16 +1,83 @@
-## Hi there 👋
+# 👋 Hi, I'm Rahul Bhardwaj
 
-<!--
-**RahulBhardwajTech/RahulBhardwajTech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 B.Tech CSE Student | Aspiring Full Stack Developer 🚀
 
-Here are some ideas to get you started:
+I'm a Computer Science student interested in Web Development and Software Development.
+I'm currently learning new technologies and building projects to improve my practical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 🎓 B.Tech in Computer Science & Engineering
+- 🌐 Interested in Web Development
+- 📚 Have basic knowledge of HTML & CSS
+- 🌱 Currently improving JavaScript and React
+- 🔧 Exploring Node.js and MongoDB
+- 🧠 Learning Data Structures & Algorithms
+- 🚀 Building projects to improve my development skills
+
+
+---
+
+## 🛠️ Tech Stack
+
+### 🌐 Frontend
+
+- HTML — Basic Knowledge
+- CSS — Basic Knowledge
+- JavaScript — Currently Learning
+- React.js — Currently Learning
+
+### ⚙️ Backend & Database
+
+- Node.js — Currently Learning
+- MongoDB — Currently Learning
+
+### 🔧 Tools
+
+- Git
+- GitHub
+- VS Code
+
+---
+
+## 📚 Currently Learning
+
+- JavaScript
+- React.js
+- Node.js
+- MongoDB
+- Data Structures & Algorithms
+- Full Stack Development
+
+---
+
+## 🚀 What I'm Working On
+
+- 🌐 Web Development
+- ⚛️ React Projects
+- 🔧 Full Stack Development
+- 🧠 DSA Practice
+- 📂 Building and improving GitHub projects
+
+---
+
+## 🎯 My Goals
+
+- 💻 Improve my Web Development skills
+- 🚀 Build 3–5 quality projects
+- ⚛️ Become confident with React
+- 🔧 Learn Backend Development
+- 📂 Maintain a professional GitHub profile
+
+
+---
+
+## 🤝 Connect With Me
+
+📌 **GitHub:** [RahulBhardwajTech](https://github.com/RahulBhardwajTech)
+
+---
+
+⭐ Thanks for visiting my profile!
